@@ -57,6 +57,3 @@ fashion = fetch_openml('fashion-mnist', version=1)
 - Replace SGDClassifier with deep learning models (CNNs).  
 - Improve similarity search using embeddings (e.g., cosine similarity).  
 - Build a web interface for uploading images and getting recommendations.  
-
-## 📜 License
-This project is licensed under the MIT License.
